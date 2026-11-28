@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#fff8e7"/>
+  <circle cx="990" cy="315" r="260" fill="#ffa64f"/>
+  <ellipse cx="990" cy="315" rx="240" ry="130" fill="none" stroke="#9da99a" stroke-width="2" transform="rotate(-24 990 315)"/>
+  <ellipse cx="990" cy="315" rx="170" ry="255" fill="none" stroke="#9da99a" stroke-width="2" transform="rotate(52 990 315)"/>
+  <circle cx="990" cy="315" r="78" fill="#fff5d7" stroke="#332313" stroke-width="2"/>
+  <text x="990" y="309" text-anchor="middle" font-family="Manrope, sans-serif" font-size="20" font-weight="700" letter-spacing="4" fill="#332313">AMBER</text>
+  <text x="990" y="355" text-anchor="middle" font-family="Manrope, sans-serif" font-size="52" font-weight="700" fill="#332313">Y</text>
+  <text x="86" y="134" font-family="Manrope, sans-serif" font-size="18" font-weight="700" letter-spacing="4" fill="#746047">PORTFOLIO / 2026</text>
+  <text x="80" y="278" font-family="Manrope, sans-serif" font-size="72" font-weight="700" letter-spacing="-4" fill="#332313">Amber Yeo</text>
+  <text x="84" y="364" font-family="Manrope, sans-serif" font-size="37" font-weight="500" fill="#8a4a16">AI, data and design</text>
+  <text x="84" y="485" font-family="Manrope, sans-serif" font-size="20" font-weight="700" letter-spacing="2" fill="#746047">YEAR 2 · ARTIFICIAL INTELLIGENCE · NUS</text>
+  <circle cx="100" cy="550" r="7" fill="#bd4e22"/>
+  <text x="122" y="558" font-family="Manrope, sans-serif" font-size="17" font-weight="500" fill="#746047">Curious by nature. Building with intent.</text>
+</svg>

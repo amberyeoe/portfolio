@@ -1,347 +1,118 @@
-<!DOCTYPE html>
-<html lang="en" dir="ltr">
+<!doctype html>
+<html lang="en">
   <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="icon" href="resources/a-logo.png">
-    <title>Amber's Portfolio</title>
-    <link rel="stylesheet" href="css/global.css">
-    <link rel="stylesheet" href="css/index.css">
-    <!-- <link rel="stylesheet" href="css/flickity.css" media="screen"> -->
-    <link rel="stylesheet" href="css/flickity.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css">
-    <link rel="stylesheet" href="css/navbar.css">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#ffa64f" />
+    <meta name="description" content="Amber Yeo is a Year 2 Artificial Intelligence student at the National University of Singapore, exploring the space between data, machine learning and thoughtful design." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Amber Yeo | AI, data and design" />
+    <meta property="og:description" content="A portfolio of projects, experiments and ideas by Amber Yeo, Year 2 Artificial Intelligence student at NUS." />
+    <meta property="og:image" content="./social-card.svg" />
+    <title>Amber Yeo | AI, data and design</title>
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./script.js" defer></script>
   </head>
   <body>
-    <nav class="topnav" id="myTopnav">
-        <div class="container">
-          <a href="#home" style="padding:0; display:inline">
-            <img src="resources/namelogo.png" alt="Logo" class="nav-logo" id="navLogo">
-          </a>
-          <a href="javascript:void(0);" class="icon" onclick="displayNav()">&#9776;</a>
-          <div class="nav-items">
-            <a href="#home" class="item">home</a>
-            <a href="#project" class="item">Projects</a> 
-            <a href="#awards" class="item">Achievements</a> 
-            <a href="#skills"class="item">Skills</a>                    
-            <a href="mailto:amberyeo21@gmail.com" class="item">Contact</a>            <a href="https://www.linkedin.com/in/amberyeo/" class="t-socials"><i class="fa-brands fa-linkedin"></i></a>
-            <a href="https://instagram.com/amberyeoe" class="t-socials"><i class="fa-brands fa-instagram"></i></a>   
-            <a href="https://github.com/amberyeoe" class="t-socials"><i class="fa-brands fa-github"></i></a>           
-          </div>
-        </div>
-        <div class="scroll-indicator" id="indicator" onclick="scrollAction()">
-          <i class="ti-angle-down"></i>
-        </div>
-              
-        <script type="text/javascript" src="js/portfolio.js"></script>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <a class="wordmark" href="#home" aria-label="Amber Yeo, home">AY<span>.</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation">
+        <span></span><span></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <a href="#work">Selected work</a>
+        <a href="#about">About</a>
+        <a href="#milestones">Milestones</a>
+        <a class="nav-contact" href="mailto:amberyeo21@gmail.com">Say hello <span aria-hidden="true">↗</span></a>
       </nav>
-      <div id="home"></div>
-      <header>
-        <h1> Hello! I'm <h1 class="name"> Amber</h1></h1>
-        <p>I am currently studying in NUS Artificial Intelligence. I am passionate
-        to learn and develop my coding skills to be better prepared for the work</p>
-      </header>
+    </header>
 
-      <section class="aboutme">
-        <div class="container">
-          <aside>
-            <img src="resources/profile.jpg">
-          </aside>
+    <main id="main">
+      <section class="hero page-wrap" id="home" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot"></span> Year 2 · Artificial Intelligence · NUS</p>
+          <h1 id="hero-title">Curious by nature.<br /><span>Building with intent.</span></h1>
+          <p class="hero-intro">I’m Amber, an AI student who enjoys turning data, code and open ended questions into useful things people can explore.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#work">Explore my work <span aria-hidden="true">↓</span></a>
+            <a class="text-link" href="mailto:amberyeo21@gmail.com">Get in touch <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="hero-footnote"><span class="tiny-mark" aria-hidden="true">●</span> Learning in public, one project at a time</div>
+        </div>
+        <div class="hero-art" aria-label="Abstract illustration of connected ideas" role="img">
+          <div class="art-topline"><span>FIELD NOTES / 01</span><span>SG · 2026</span></div>
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <div class="orbit-node node-a">DATA</div><div class="orbit-node node-b">IDEAS</div>
+          <div class="orbit-node node-c">PEOPLE</div><div class="orbit-node node-d">AI</div>
+          <div class="art-core"><span>AMBER</span><strong>Y</strong><small>YEO</small></div>
+          <span class="art-mark mark-one">01</span><span class="art-mark mark-two">curiosity → clarity</span>
+          <div class="art-bottomline"><span>THINK / MAKE / LEARN</span><span class="art-dot" aria-hidden="true">●</span></div>
+        </div>
+        <a class="scroll-cue" href="#work" aria-label="Scroll to selected work"><span></span> Scroll to explore</a>
+      </section>
 
-          <article>
-            <h2 class="section-title">About <h2 class="name">me</2></h2>
-            <p>
-              I graduated from NYP Applied AI and Analytics with merit and now continuing my studies at NUS. 
-              I might be shy at first, but after warming up and getting to know people I become more extroverted ! 
-              Personally, I think first steps are the most difficult to make as someone who once feared rejection but I have been working on meeting new people, making new experiences and just being more open to trying without caring about the outcome. 
-              Challenging things makes me excited as the harder the problem the greater the satisfaction of solving the challenge.
-              During my spare time, I like to go cafe hopping with my friends and talk endlessly.
-            </p>
-            <a href="resources/amber_resume.pdf" class="link" target="_blank">Resume PDF</a>
+      <section class="intro-statement page-wrap reveal" aria-label="Personal statement">
+        <p class="section-kicker">A small guiding thought</p>
+        <h2 class="word-reveal">I like the moment when a complex idea becomes something clear, useful and human.</h2>
+        <div class="statement-side">A practice in asking better questions<br />and making thoughtful things.</div>
+      </section>
+
+      <section class="work-section page-wrap" id="work" aria-labelledby="work-title">
+        <div class="section-heading reveal">
+          <div><p class="section-kicker">01 / Selected work</p><h2 id="work-title">A few things<br />I’ve made.</h2></div>
+          <p class="section-note">A growing collection from applied AI, data analytics, web development and design.</p>
+        </div>
+        <div class="project-grid">
+          <article class="project-card project-feature reveal">
+            <div class="project-art art-data" aria-hidden="true"><span class="visual-label">DATA / STORY</span><div class="chart-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="chart-line"></div><span class="chart-axis">01&nbsp;&nbsp;&nbsp;02&nbsp;&nbsp;&nbsp;03&nbsp;&nbsp;&nbsp;04</span><span class="visual-stamp">SG<br />LIVING</span></div>
+            <div class="project-info"><div class="project-meta"><span>DATA VISUALISATION</span><span>01</span></div><h3>Singapore is a good place to live or work in</h3><p>An exploration of Singapore through business data, visual patterns and an evidence led hypothesis.</p><div class="tag-list"><span>Visual analytics</span><span>Research</span><span>Storytelling</span></div><a class="project-link" href="https://youtu.be/GwyiA7Kgutk" target="_blank" rel="noreferrer">Watch project demo <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-art art-league" aria-hidden="true"><span class="visual-label">MATCH / MODEL</span><div class="match-ring"><span>W</span><span>L</span><b>50:50</b></div><div class="match-grid"></div><span class="visual-stamp stamp-green">GAME<br />DATA</span></div>
+            <div class="project-info"><div class="project-meta"><span>BIG DATA + ML</span><span>02</span></div><h3>Multiplayer game win rates</h3><p>A cloud data pipeline and modelling project studying how League of Legends match attributes relate to game outcomes.</p><div class="tag-list"><span>ETL</span><span>Cloud</span><span>Machine learning</span></div><a class="project-link" href="https://github.com/amberyeoe/BDMP-League-of-Legends" target="_blank" rel="noreferrer">View project on GitHub <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-art art-detect" aria-hidden="true"><span class="visual-label">VISION / OBJECT</span><div class="scan-box"><span></span><i></i><b>OBJECT DETECTED</b></div><div class="scan-cross cross-one"></div><div class="scan-cross cross-two"></div><span class="visual-stamp stamp-orange">VISION<br />LAB</span></div>
+            <div class="project-info"><div class="project-meta"><span>COMPUTER VISION</span><span>03</span></div><h3>Object detection with AutoML</h3><p>A prototype exploring how a trained model can recognise objects in images using Google AutoML.</p><div class="tag-list"><span>AI services</span><span>Image data</span><span>AutoML</span></div><a class="project-link" href="https://youtu.be/czh2Vv7TXEE" target="_blank" rel="noreferrer">Watch model demo <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="project-card project-wide reveal">
+            <div class="project-art art-web" aria-hidden="true"><span class="visual-label">WEB / EXPERIENCE</span><div class="browser-window"><div class="browser-dots"><i></i><i></i><i></i></div><div class="browser-content"><span>LE TIMELESS</span><b>A slower kind<br />of escape.</b><i></i></div></div><span class="visual-stamp stamp-blue">DESIGN<br />STUDIO</span></div>
+            <div class="project-info"><div class="project-meta"><span>WEB DESIGN + DEVELOPMENT</span><span>04</span></div><h3>Le Timeless Trésor</h3><p>A vintage inspired hotel website designed and developed as a team using HTML, CSS and JavaScript.</p><div class="tag-list"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><a class="project-link" href="https://letimelesstresor.netlify.app/" target="_blank" rel="noreferrer">Visit the website <span aria-hidden="true">↗</span></a></div>
           </article>
         </div>
+        <p class="work-footnote">More experiments live in my <a href="https://github.com/amberyeoe" target="_blank" rel="noreferrer">GitHub profile ↗</a>.</p>
       </section>
 
-      <section class="project" id="project">
-        <h2 class="section-title">Projects</h2>
-        <div class="inner" style="margin-bottom: 20px;">
-          <div class="container">
-            <img src="resources/uxd.jpg" class="uxd-img">
-            <article class="uxd">
-              <h4>Le Timeless Trésor</h4>
-              <hr class="horizontal-line">
-              <p>A Luxury Vintage hotel website</p>
-              <p>Task: To design and develop an intuitive hotel web user interface as a team using HTML, CSS and JavaScript</p>
-              <p>Module: UX Design</p>
-              <a href="https://letimelesstresor.netlify.app/" target="_blank" class="link">Website Link</a>
-              <a href="projects/uxd.html"><button class="button-style2" id='uxd-btn' >Learn More</button></a>
-            </article>
-          </div>
-          
-          <div class="container">
-            <img src="resources/vap.jpg">
-            <article class="vap">
-              <h4>Singapore is a Good Place to Live or Work in</h4>
-              <hr class="horizontal-line">
-              <p>Task: To use data visualisation tools and techniques to visualise data insights, trends, patterns and relationships in business data and support our hypothesis</p>
-              <p>Module: Visual Analytics Project</p>
-              <a href="https://youtu.be/GwyiA7Kgutk" target="_blank" class="link">Dashboard Demo</a>
-              <a href="projects/vap.html"><button class="button-style2">Learn More</button></a>
-            </article>
-          </div>
-
-          <div class="container">
-            <img src="resources/pap.png">
-            <article class="pap">
-              <h4>Predictive Analytics Project</h4>
-              <hr class="horizontal-line">
-              <p>Task: A project where my teammates and I used statistical methods to verify or disprove our created hypothesis and sub-hypothesis</p>
-              <p>Module: Predictive Analytics Project</p>
-              <a href="resources/PAP IT2386.pdf" class="link" target="_blank">Final Project Slides</a>
-              <a href="projects/pap.html"><button class="button-style2">Learn More</button></a>
-            </article>
-          </div>
-
-        </div>
-        <div class="inner">
-          <div class="container">
-            <img src="resources/srm.jpg">
-            <article class="srm">
-              <h4>Singapore is a Good Country to live in</h4>
-              <hr class="horizontal-line">
-              <p>Task: A project where my teammates and I used statistical methods to verify or disprove our created hypothesis and sub-hypothesis</p>
-              <p>Module: Statistical Research Methods</p>
-              <a href="resources/Statistical Report.pdf" target="_blank" class="link">Report PDF</a>
-              <a href="projects/srm.html"><button class="button-style2">Learn More</button></a>
-            </article>
-          </div>
-
-          <div class="container">
-            <img src="resources/pytea.png">
-            <article class="wedap">
-              <h4>PyTea Ordering Website</h4>
-              <hr class="horizontal-line">
-              <p>Task: Develop web flask, html, css, javascript, bootstrap and shelve database to create a web application with CRUD functions</p>
-              <p>Module: Web Application Programming</p>
-              <a href="projects/wedap.html"><button class="button-style2" >Learn More</button></a>
-            </article>
-          </div>
-
-          <div class="container">
-            <img src="resources/webdb.png">
-            <article class="webdb">
-              <h4>Quiz Game Website</h4>
-              <hr class="horizontal-line">
-              <p>Task: Develop a web application with CRUD functions using php, sql database, html, css, javascript </p>
-              <p>Module: Web Database Programming</p>
-              <a href="resources/WEBDB - Technical Report.pdf" target="_blank" class="link">Report PDF</a>
-              <a href="https://youtu.be/h3VSX_NzaEA" target="_blank"><button class="button-style2">Website Demo</button></a>
-            </article>
-          </div>
-        </div>
-        <div class="inner">
-          <div class="container">
-            <img src="resources/automl.jpg" alt="object-detection">
-            <article>
-              <h4>Weapon Object Detection</h4>
-              <hr class="horizontal-line">
-              <p>Task: To craft a business case, prepare your images and use Google AutoML to train and deploy a model for object detection </p>
-              <p>Module: AI Services in Analytics</p>
-              <a href="https://youtu.be/czh2Vv7TXEE" target="_blank" class="link">Demo</a>
-              <a href="projects/aia.html"><button class="button-style2" >Learn More</button></a>
-            </article>
-          </div>
-
-          <div class="container">
-            <img src="resources/lol.png" alt="league of legends">
-            <article>
-              <h4>Multiplayer Games Win Rates</h4>
-              <hr class="horizontal-line">
-              <p>Task: Big Data Pipeline to Perform ETL on Big Data on Cloud, to be used to train and test ML Models</p>
-              <p>Module: Big Data Management Project</p>
-              <a href="resources/BDMP_final_presentation.pdf" target="_blank" class="link">Final Project Slides</a>
-              <a href="resources/bdmp_final_report.pdf" target="_blank"><button class="button-style2">Final Report</button></a>
-            </article>
-          </div>
-
-          <div class="container">
-            <!-- <img src="" alt="">
-            <article>
-              <h4></h4>
-              <hr class="horizontal-line">
-              <p></p>
-              <p></p>
-              <a href=""></a>
-              <a href=""></a>
-            </article> -->
-          </div>
+      <section class="about-section" id="about" aria-labelledby="about-title">
+        <div class="page-wrap about-grid">
+          <div class="about-heading reveal"><p class="section-kicker">02 / A little about me</p><h2 id="about-title">Learning to<br />make a difference.</h2><div class="about-doodle" aria-hidden="true"></div></div>
+          <div class="about-copy reveal"><p class="about-lead">I’m currently a Year 2 student studying Artificial Intelligence at the National University of Singapore.</p><p>Before NUS, I graduated with merit in Applied AI and Analytics from Nanyang Polytechnic. I enjoy a challenge, especially when it gives me a chance to learn by making something real.</p><p>Outside class, you might find me cafe hopping with friends, exploring a new idea, or working through a problem until it finally clicks.</p><a class="text-link" href="mailto:amberyeo21@gmail.com">I’d love to hear from you <span aria-hidden="true">↗</span></a></div>
+          <div class="about-stats reveal"><div class="stat-card"><span class="stat-icon">◎</span><strong>Y2</strong><span>Artificial Intelligence<br />at NUS</span></div><div class="stat-card"><span class="stat-icon">↗</span><strong>01</strong><span>Hackathon<br />runner up</span></div><div class="stat-card"><span class="stat-icon">◎</span><strong>∞</strong><span>Questions<br />to explore</span></div></div>
         </div>
       </section>
 
-      <section class="awards" id="awards">
-        <h2 class="section-title">Achievements</h2>
-        <div class="carousel" data-flickity='{ "wrapAround": true, "selectedAttraction":0.068, "friction":0.4}'>
-          <div class="carousel-cell">
-              <div class="award">
-                  <aside>
-                    <img src="resources/aws.jpg" alt="">
-                  </aside>
-                  <article>
-                    <h4>AWS Build On Hackathon</h4>
-                    <h5>1st Runner Up | National University Health System</h5>
-                    <p>My first actual hackathon I've participated. It was very new to me and I had to juggle between my part time job and creating prototypes for the final presentation.
-                      It was a fulfilling and memorable experience.
-                    </p>
-                  </article>
-              </div>
-          </div>
-          <div class="carousel-cell">
-            <div class="award">
-                <aside>
-                  <img src="resources/geekout.jpg" alt="">
-                </aside>
-                <article>
-                  <h4>GovTech GeekOut</h4>
-                  <h5>5 day Bootcamp</h5>
-                  <p>Multiple workshops and a hackathon to introduce me into the different areas in information technology. Collaborated with different people from JCs and Polytechics, 
-                    with different skillsets to create an idea and prototype for the hackathon. </p>
-                </article>
-            </div>
-          </div>
-          <div class="carousel-cell">
-            <div class="award">
-                <aside>
-                  <img src="resources/coursera2.png" alt="">
-                </aside>
-                <article>
-                  <h4>IT Automation with Python Coursera</h4>
-                  <h5>Google</h5>
-                  <p>Completed 6 online courses on IT automation using Google Cloud, Git, Github, Python etc. over the semester break</p>
-                </article>
-            </div>
-          </div>
-          <div class="carousel-cell">
-            <div class="award">
-                <aside>
-                  <img src="resources/coursera-data.png" alt="">
-                </aside>
-                <article>
-                  <h4>Data Analytics Coursera</h4>
-                  <h5>Google</h5>
-                  <p>Completed 8 online courses on Data Analytics using SQL, Kaggle, R programming, Excel etc. over the semester break</p>
-                </article>
-            </div>
-          </div>
-          <div class="carousel-cell">
-            <div class="award">
-                <aside>
-                  <img src="resources/coursera.jpg" alt="">
-                </aside>
-                <article>
-                  <h4>UX Design Coursera</h4>
-                  <h5>Google</h5>
-                  <p>Completed 2 online courses on UX Design over the semester break</p>
-                </article>
-            </div>
-          </div>
-          <div class="carousel-cell">
-            <div class="award">
-                <aside>
-                  <img src="resources/powerbicert.png" alt="">
-                </aside>
-                <article>
-                  <h4>Microsoft Certified: Power BI Data Analyst Associate</h4>
-                  <h5>Microsoft Power BI</h5>
-                  <p>I was able to demonstrate that I could prepare the data; model the data; visualize and analyze the data; and deploy and maintain assets in Power BI.</p>
-                </article>
-            </div>
-          </div>
-          <div class="carousel-cell">
-            <div class="award">
-                <aside>
-                  <img src="resources/directors.jpeg" alt="">
-                </aside>
-                <article>
-                  <h4>Director's List</h4>
-                  <h5>Top 15% of Cohort</h5>
-                  <p> Awarded for AY2022/2023 Semester 1 & 2, AY2023/2024 Semester 1, AY2024/2025 Semester 1.
-                    Adapted to the new environment and put my best foot forward in whatever I did.</p>
-                </article>
-            </div>
-          </div>
+      <section class="milestones-section page-wrap" id="milestones" aria-labelledby="milestones-title">
+        <div class="section-heading reveal"><div><p class="section-kicker">03 / Milestones</p><h2 id="milestones-title">Small wins.<br />Big lessons.</h2></div><p class="section-note">Experiences that have shaped how I learn, work with others and keep going.</p></div>
+        <div class="milestone-list">
+          <article class="milestone reveal"><span class="milestone-number">01</span><div><h3>AWS Build On Hackathon</h3><p>First runner up · National University Health System</p></div><span class="milestone-symbol">↗</span></article>
+          <article class="milestone reveal"><span class="milestone-number">02</span><div><h3>Director’s List</h3><p>Recognised across multiple semesters at Nanyang Polytechnic</p></div><span class="milestone-symbol">◎</span></article>
+          <article class="milestone reveal"><span class="milestone-number">03</span><div><h3>Microsoft Power BI Data Analyst</h3><p>Certified in preparing, modelling, analysing and presenting data</p></div><span class="milestone-symbol">◎</span></article>
         </div>
       </section>
 
-      <section class="skills" id="skills">
-        <h2 class="section-title">Skills and Tools</h2>
-        <div class="container">
-           <img src="resources/html.png" alt="html" title="html">
-           <img src="resources/css.png" alt="css" title="css">
-           <img src="resources/javascript.png" alt="javascript" title="javascript">
-           <img src="resources/python.png" alt="python" title="python">
-           <img src="resources/powerbi.png" alt="power bi" title="power bi">
-           <img src="resources/oracle.png" alt="oracle" title="oracle">
-           <img src="resources/sql.png" alt="sql" title="sql">
-           <img src="resources/linux.png" alt="linux" title="linux">
-           <img src="resources/figma.png" alt="figma" title="figma">
-           <img src="resources/git.png" alt="git" title="git">
-           <img src="resources/ubuntu.png" alt="ubuntu" title="ubuntu">
-           <img src="resources/github.png" alt="github" title="github">
-           <img src="resources/reactjs.png" alt="reactjs" title="reactjs">
-           <img src="resources/flask.png" alt="flask" title="flask">
-           <img src="resources/gcloud.png" alt="google cloud" title="Google Cloud">
-           <img src="resources/d3.png" alt="d3" title="d3.js">
-           <img src="resources/sas.png" alt="sas" title="sas technology">
-          </div>
+      <section class="contact-section page-wrap reveal" id="contact" aria-labelledby="contact-title">
+        <p class="section-kicker">Have a question, idea or interesting problem?</p>
+        <h2 id="contact-title">Let’s make<br /><span>something useful.</span></h2>
+        <a class="button button-light" href="mailto:amberyeo21@gmail.com">Write me an email <span aria-hidden="true">↗</span></a>
+        <div class="contact-orbit" aria-hidden="true"><span>HELLO</span></div>
       </section>
+    </main>
 
-      <!-- <section class="testimonal">
-        for next time
-      </section> -->
-
-      <footer class="footer">
-        <div class="container">
-
-          <div class="box footer-left">
-            <img src="resources/namelogo.png"/>
-            <div class="socials">
-              <a href="https://www.linkedin.com/in/amber-yeo-51a4b2242/"><i class="fa-brands fa-linkedin"></i></a>
-              <a href="https://instagram.com/amberyeoe?igshid=YmMyMTA2M2Y="><i class="fa-brands fa-instagram"></i></a>
-              <a href="https://github.com/amberyeoe"><i class="fa-brands fa-github"></i></a>           
-
-            </div>
-          </div>                 
-          <div class="box">
-            <div class="email">
-              <div class="footer-header">
-                <i class="fas fa-envelope"></i>
-                <h3>Email</h3>
-              </div>
-              <p>Amberyeoen@gmail.com</p>
-            </div>
-          
-            <div class="contact">
-              <div class="footer-header">
-                <i class="fas fa-phone"></i>
-                <h3>Contact</h3>
-              </div>
-              <p class="phone">+65-91717374</p>
-            </div>
-          </div>
-          <hr>
-        </div>
-
-        <section style="width:100%;margin:0px;">
-         <div class="copyright" style="padding: 10px;">
-           <div style="width:100%; padding: 20px; text-align: center">
-             <p>Copyright 2022 &copy; Amber Yeo | All rights reserved.</p>
-           </div>
-         </div>
-        </section>
-     </footer>
-     <script src="js/flickity.pkgd.min.js"></script>
-     <script src="js/flickity.js"></script>
-     <script src="js/portfolio.js"></script>
-     <script src="js/projects.js"></script>
-   </body>
- </html>
+    <footer class="site-footer page-wrap"><a class="wordmark" href="#home" aria-label="Back to top">AY<span>.</span></a><p>Made with curiosity in Singapore.</p><div><a href="https://github.com/amberyeoe" target="_blank" rel="noreferrer">GitHub ↗</a><a href="mailto:amberyeo21@gmail.com">Email ↗</a></div><small>© <span id="year"></span> Amber Yeo</small></footer>
+  </body>
+</html>
